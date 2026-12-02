@@ -158,9 +158,9 @@
     {
       "name": "LangChain",
       "category": "ai",
-      "filename": "lang-chain.png",
-      "path": "ai/lang-chain.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/lang-chain.png"
+      "filename": "langchain.png",
+      "path": "ai/langchain.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/langchain.png"
     },
     {
       "name": "Granola",
@@ -249,16 +249,16 @@
     {
       "name": "daisyUI",
       "category": "library",
-      "filename": "daisy-ui.png",
-      "path": "library/daisy-ui.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/daisy-ui.png"
+      "filename": "daisyui.png",
+      "path": "library/daisyui.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/daisyui.png"
     },
     {
       "name": "PayPal",
       "category": "payment",
-      "filename": "pay-pal.png",
-      "path": "payment/pay-pal.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/payment/pay-pal.png"
+      "filename": "paypal.png",
+      "path": "payment/paypal.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/payment/paypal.png"
     },
     {
       "name": "Google Drive",
@@ -473,9 +473,9 @@
     {
       "name": "NuxtHub",
       "category": "library",
-      "filename": "nuxt-hub.png",
-      "path": "library/nuxt-hub.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/nuxt-hub.png"
+      "filename": "nuxthub.png",
+      "path": "library/nuxthub.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/nuxthub.png"
     },
     {
       "name": "Docus",
@@ -550,9 +550,9 @@
     {
       "name": "WorkOS",
       "category": "software",
-      "filename": "work-os.png",
-      "path": "software/work-os.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/work-os.png"
+      "filename": "workos.png",
+      "path": "software/workos.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/workos.png"
     },
     {
       "name": "Whop",
@@ -578,9 +578,9 @@
     {
       "name": "OpenSea",
       "category": "crypto",
-      "filename": "open-sea.png",
-      "path": "crypto/open-sea.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/crypto/open-sea.png"
+      "filename": "opensea.png",
+      "path": "crypto/opensea.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/crypto/opensea.png"
     },
     {
       "name": "Algolia",
@@ -676,9 +676,9 @@
     {
       "name": "WakaTime",
       "category": "devtool",
-      "filename": "waka-time.png",
-      "path": "devtool/waka-time.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/waka-time.png"
+      "filename": "wakatime.png",
+      "path": "devtool/wakatime.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/wakatime.png"
     },
     {
       "name": "Styled Components",
@@ -718,9 +718,9 @@
     {
       "name": "YouTube",
       "category": "google",
-      "filename": "you-tube.png",
-      "path": "google/you-tube.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/google/you-tube.png"
+      "filename": "youtube.png",
+      "path": "google/youtube.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/google/youtube.png"
     },
     {
       "name": "Astro",
@@ -767,9 +767,9 @@
     {
       "name": "LinkedIn",
       "category": "social",
-      "filename": "linked-in.png",
-      "path": "social/linked-in.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/linked-in.png"
+      "filename": "linkedin.png",
+      "path": "social/linkedin.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/linkedin.png"
     },
     {
       "name": "Telegram",
@@ -788,9 +788,9 @@
     {
       "name": "WhatsApp",
       "category": "social",
-      "filename": "whats-app.png",
-      "path": "social/whats-app.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/whats-app.png"
+      "filename": "whatsapp.png",
+      "path": "social/whatsapp.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/whatsapp.png"
     },
     {
       "name": "Headless UI",
@@ -830,9 +830,9 @@
     {
       "name": "MongoDB",
       "category": "database",
-      "filename": "mongo-db.png",
-      "path": "database/mongo-db.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/mongo-db.png"
+      "filename": "mongodb.png",
+      "path": "database/mongodb.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/mongodb.png"
     },
     {
       "name": "Moon",
@@ -858,9 +858,9 @@
     {
       "name": "LearnThis",
       "category": "education",
-      "filename": "learn-this.png",
-      "path": "education/learn-this.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/learn-this.png"
+      "filename": "learnthis.png",
+      "path": "education/learnthis.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/learnthis.png"
     },
     {
       "name": "Visual Studio",
@@ -893,16 +893,16 @@
     {
       "name": "JavaScript",
       "category": "language",
-      "filename": "java-script.png",
-      "path": "language/java-script.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/java-script.png"
+      "filename": "javascript.png",
+      "path": "language/javascript.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/javascript.png"
     },
     {
       "name": "jQuery",
       "category": "library",
-      "filename": "j-query.png",
-      "path": "library/j-query.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/j-query.png"
+      "filename": "jquery.png",
+      "path": "library/jquery.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/jquery.png"
     },
     {
       "name": "Rapid API",
@@ -914,9 +914,9 @@
     {
       "name": "TypeScript",
       "category": "language",
-      "filename": "type-script.png",
-      "path": "language/type-script.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/type-script.png"
+      "filename": "typescript.png",
+      "path": "language/typescript.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/typescript.png"
     },
     {
       "name": "Bun",
@@ -928,9 +928,9 @@
     {
       "name": "BuildShip",
       "category": "ai",
-      "filename": "build-ship.png",
-      "path": "ai/build-ship.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/build-ship.png"
+      "filename": "buildship.png",
+      "path": "ai/buildship.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/buildship.png"
     },
     {
       "name": "Twilio",
@@ -977,16 +977,16 @@
     {
       "name": "NestJS",
       "category": "framework",
-      "filename": "nest-js.png",
-      "path": "framework/nest-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/nest-js.png"
+      "filename": "nestjs.png",
+      "path": "framework/nestjs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/nestjs.png"
     },
     {
       "name": "GitHub Copilot",
       "category": "software",
-      "filename": "git-hub-copilot.png",
-      "path": "software/git-hub-copilot.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/git-hub-copilot.png"
+      "filename": "github-copilot.png",
+      "path": "software/github-copilot.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/github-copilot.png"
     },
     {
       "name": "Railway",
@@ -1012,9 +1012,9 @@
     {
       "name": "GoDaddy",
       "category": "hosting",
-      "filename": "go-daddy.png",
-      "path": "hosting/go-daddy.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/go-daddy.png"
+      "filename": "godaddy.png",
+      "path": "hosting/godaddy.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/godaddy.png"
     },
     {
       "name": "Udemy",
@@ -1026,9 +1026,9 @@
     {
       "name": "GraphQL",
       "category": "language",
-      "filename": "graph-ql.png",
-      "path": "language/graph-ql.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/graph-ql.png"
+      "filename": "graphql.png",
+      "path": "language/graphql.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/graphql.png"
     },
     {
       "name": "Grok",
@@ -1040,9 +1040,9 @@
     {
       "name": "GitLab",
       "category": "software",
-      "filename": "git-lab.png",
-      "path": "software/git-lab.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/git-lab.png"
+      "filename": "gitlab.png",
+      "path": "software/gitlab.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/gitlab.png"
     },
     {
       "name": "Prisma",
@@ -1166,30 +1166,30 @@
     {
       "name": "Microsoft OneDrive",
       "category": "hosting",
-      "filename": "microsoft-one-drive.png",
-      "path": "hosting/microsoft-one-drive.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/microsoft-one-drive.png"
+      "filename": "microsoft-onedrive.png",
+      "path": "hosting/microsoft-onedrive.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/microsoft-onedrive.png"
     },
     {
       "name": "Microsoft OneNote",
       "category": "software",
-      "filename": "microsoft-one-note.png",
-      "path": "software/microsoft-one-note.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/microsoft-one-note.png"
+      "filename": "microsoft-onenote.png",
+      "path": "software/microsoft-onenote.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/microsoft-onenote.png"
     },
     {
       "name": "Microsoft PowerPoint",
       "category": "software",
-      "filename": "microsoft-power-point.png",
-      "path": "software/microsoft-power-point.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/microsoft-power-point.png"
+      "filename": "microsoft-powerpoint.png",
+      "path": "software/microsoft-powerpoint.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/microsoft-powerpoint.png"
     },
     {
       "name": "Microsoft SharePoint",
       "category": "hosting",
-      "filename": "microsoft-share-point.png",
-      "path": "hosting/microsoft-share-point.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/microsoft-share-point.png"
+      "filename": "microsoft-sharepoint.png",
+      "path": "hosting/microsoft-sharepoint.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/hosting/microsoft-sharepoint.png"
     },
     {
       "name": "Microsoft Teams",
@@ -1215,23 +1215,23 @@
     {
       "name": "JetBrains",
       "category": "software",
-      "filename": "jet-brains-jetbrains.png",
-      "path": "software/jet-brains-jetbrains.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-jetbrains.png"
+      "filename": "jetbrains.png",
+      "path": "software/jetbrains.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains.png"
     },
     {
       "name": "JetBrains Rider",
       "category": "software",
-      "filename": "jet-brains-rider.png",
-      "path": "software/jet-brains-rider.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-rider.png"
+      "filename": "jetbrains-rider.png",
+      "path": "software/jetbrains-rider.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-rider.png"
     },
     {
       "name": "PlanetScale",
       "category": "database",
-      "filename": "planet-scale.png",
-      "path": "database/planet-scale.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/planet-scale.png"
+      "filename": "planetscale.png",
+      "path": "database/planetscale.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/planetscale.png"
     },
     {
       "name": "Playwright",
@@ -1313,9 +1313,9 @@
     {
       "name": "IntelliJ IDEA",
       "category": "software",
-      "filename": "intelli-j-idea.png",
-      "path": "software/intelli-j-idea.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/intelli-j-idea.png"
+      "filename": "intellij-idea.png",
+      "path": "software/intellij-idea.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/intellij-idea.png"
     },
     {
       "name": "Jasmine",
@@ -1341,16 +1341,16 @@
     {
       "name": "JetBrains",
       "category": "software",
-      "filename": "jet-brains-jetbrains-solid.png",
-      "path": "software/jet-brains-jetbrains-solid.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-jetbrains-solid.png"
+      "filename": "jetbrains-solid.png",
+      "path": "software/jetbrains-solid.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-solid.png"
     },
     {
       "name": "KrakenJS",
       "category": "framework",
-      "filename": "kraken-js.png",
-      "path": "framework/kraken-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/kraken-js.png"
+      "filename": "krakenjs.png",
+      "path": "framework/krakenjs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/krakenjs.png"
     },
     {
       "name": "Laravel",
@@ -1362,9 +1362,9 @@
     {
       "name": "MariaDB",
       "category": "database",
-      "filename": "maria-db.png",
-      "path": "database/maria-db.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/maria-db.png"
+      "filename": "mariadb.png",
+      "path": "database/mariadb.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/mariadb.png"
     },
     {
       "name": "Material UI",
@@ -1376,9 +1376,9 @@
     {
       "name": "MySQL",
       "category": "database",
-      "filename": "my-sql.png",
-      "path": "database/my-sql.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/my-sql.png"
+      "filename": "mysql.png",
+      "path": "database/mysql.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/mysql.png"
     },
     {
       "name": "Parcel",
@@ -1397,9 +1397,9 @@
     {
       "name": "PostgreSQL",
       "category": "database",
-      "filename": "postgre-sql.png",
-      "path": "database/postgre-sql.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/postgre-sql.png"
+      "filename": "postgresql.png",
+      "path": "database/postgresql.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/postgresql.png"
     },
     {
       "name": "React Query",
@@ -1425,9 +1425,9 @@
     {
       "name": "RedwoodJS",
       "category": "framework",
-      "filename": "redwood-js.png",
-      "path": "framework/redwood-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/redwood-js.png"
+      "filename": "redwoodjs.png",
+      "path": "framework/redwoodjs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/redwoodjs.png"
     },
     {
       "name": "Ruby",
@@ -1481,9 +1481,9 @@
     {
       "name": "TypeORM",
       "category": "database",
-      "filename": "type-orm.png",
-      "path": "database/type-orm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/type-orm.png"
+      "filename": "typeorm.png",
+      "path": "database/typeorm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/database/typeorm.png"
     },
     {
       "name": "Unity",
@@ -1509,9 +1509,9 @@
     {
       "name": "OpenBootcamp",
       "category": "education",
-      "filename": "open-bootcamp.png",
-      "path": "education/open-bootcamp.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/open-bootcamp.png"
+      "filename": "openbootcamp.png",
+      "path": "education/openbootcamp.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/openbootcamp.png"
     },
     {
       "name": "Digital Ocean",
@@ -1677,9 +1677,9 @@
     {
       "name": "WindiCSS",
       "category": "framework",
-      "filename": "windi-css.png",
-      "path": "framework/windi-css.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/windi-css.png"
+      "filename": "windicss.png",
+      "path": "framework/windicss.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/windicss.png"
     },
     {
       "name": "Mastodon",
@@ -1740,9 +1740,9 @@
     {
       "name": "hCaptcha",
       "category": "software",
-      "filename": "h-captcha.png",
-      "path": "software/h-captcha.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/h-captcha.png"
+      "filename": "hcaptcha.png",
+      "path": "software/hcaptcha.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/hcaptcha.png"
     },
     {
       "name": "Appwrite",
@@ -1803,9 +1803,9 @@
     {
       "name": "WordPress",
       "category": "software",
-      "filename": "word-press.png",
-      "path": "software/word-press.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/word-press.png"
+      "filename": "wordpress.png",
+      "path": "software/wordpress.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/wordpress.png"
     },
     {
       "name": "Microsoft",
@@ -1845,9 +1845,9 @@
     {
       "name": "RxJS",
       "category": "library",
-      "filename": "rx-js.png",
-      "path": "library/rx-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/rx-js.png"
+      "filename": "rxjs.png",
+      "path": "library/rxjs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/rxjs.png"
     },
     {
       "name": "Electron",
@@ -1957,16 +1957,16 @@
     {
       "name": "WebKit",
       "category": "software",
-      "filename": "web-kit.png",
-      "path": "software/web-kit.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/web-kit.png"
+      "filename": "webkit.png",
+      "path": "software/webkit.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/webkit.png"
     },
     {
       "name": "DuckDuckGo",
       "category": "software",
-      "filename": "duck-duck-go.png",
-      "path": "software/duck-duck-go.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/duck-duck-go.png"
+      "filename": "duckduckgo.png",
+      "path": "software/duckduckgo.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/duckduckgo.png"
     },
     {
       "name": "Obsidian",
@@ -1999,9 +1999,9 @@
     {
       "name": "OpenAI",
       "category": "ai",
-      "filename": "open-ai.png",
-      "path": "ai/open-ai.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-ai.png"
+      "filename": "openai.png",
+      "path": "ai/openai.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/openai.png"
     },
     {
       "name": "Threads",
@@ -2020,9 +2020,9 @@
     {
       "name": "VueUse",
       "category": "library",
-      "filename": "vue-use.png",
-      "path": "library/vue-use.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/vue-use.png"
+      "filename": "vueuse.png",
+      "path": "library/vueuse.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/vueuse.png"
     },
     {
       "name": "Microsoft SQL Server ",
@@ -2048,9 +2048,9 @@
     {
       "name": "PandaCSS",
       "category": "library",
-      "filename": "panda-css.png",
-      "path": "library/panda-css.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/panda-css.png"
+      "filename": "pandacss.png",
+      "path": "library/pandacss.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/pandacss.png"
     },
     {
       "name": "Pulumi",
@@ -2062,9 +2062,9 @@
     {
       "name": "FastAPI",
       "category": "framework",
-      "filename": "fast-api.png",
-      "path": "framework/fast-api.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/fast-api.png"
+      "filename": "fastapi.png",
+      "path": "framework/fastapi.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/fastapi.png"
     },
     {
       "name": "Codium",
@@ -2202,9 +2202,9 @@
     {
       "name": "InDesign",
       "category": "adobe",
-      "filename": "in-design.png",
-      "path": "adobe/in-design.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/in-design.png"
+      "filename": "indesign.png",
+      "path": "adobe/indesign.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/indesign.png"
     },
     {
       "name": "Lightroom",
@@ -2559,9 +2559,9 @@
     {
       "name": "MetaMask",
       "category": "crypto",
-      "filename": "meta-mask.png",
-      "path": "crypto/meta-mask.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/crypto/meta-mask.png"
+      "filename": "metamask.png",
+      "path": "crypto/metamask.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/crypto/metamask.png"
     },
     {
       "name": "shadcn/ui",
@@ -2657,37 +2657,37 @@
     {
       "name": "JetBrains WebStorm",
       "category": "software",
-      "filename": "jet-brains-web-storm.png",
-      "path": "software/jet-brains-web-storm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-web-storm.png"
+      "filename": "jetbrains-webstorm.png",
+      "path": "software/jetbrains-webstorm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-webstorm.png"
     },
     {
       "name": "JetBrains PyCharm",
       "category": "software",
-      "filename": "jet-brains-py-charm.png",
-      "path": "software/jet-brains-py-charm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-py-charm.png"
+      "filename": "jetbrains-pycharm.png",
+      "path": "software/jetbrains-pycharm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-pycharm.png"
     },
     {
       "name": "JetBrains Fleet",
       "category": "software",
-      "filename": "jet-brains-fleet.png",
-      "path": "software/jet-brains-fleet.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-fleet.png"
+      "filename": "jetbrains-fleet.png",
+      "path": "software/jetbrains-fleet.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-fleet.png"
     },
     {
       "name": "JetBrains RubyMine",
       "category": "software",
-      "filename": "jet-brains-ruby-mine.png",
-      "path": "software/jet-brains-ruby-mine.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-ruby-mine.png"
+      "filename": "jetbrains-rubymine.png",
+      "path": "software/jetbrains-rubymine.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-rubymine.png"
     },
     {
       "name": "JetBrains PhpStorm",
       "category": "software",
-      "filename": "jet-brains-php-storm.png",
-      "path": "software/jet-brains-php-storm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jet-brains-php-storm.png"
+      "filename": "jetbrains-phpstorm.png",
+      "path": "software/jetbrains-phpstorm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/jetbrains-phpstorm.png"
     },
     {
       "name": "Monkeytype",
@@ -2699,9 +2699,9 @@
     {
       "name": "PyCharm",
       "category": "software",
-      "filename": "py-charm.png",
-      "path": "software/py-charm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/py-charm.png"
+      "filename": "pycharm.png",
+      "path": "software/pycharm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/pycharm.png"
     },
     {
       "name": "Shopify",
@@ -2783,9 +2783,9 @@
     {
       "name": "TrustPilot",
       "category": "software",
-      "filename": "trust-pilot.png",
-      "path": "software/trust-pilot.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/trust-pilot.png"
+      "filename": "trustpilot.png",
+      "path": "software/trustpilot.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/trustpilot.png"
     },
     {
       "name": "Raycast",
@@ -2832,9 +2832,9 @@
     {
       "name": "PlayStation",
       "category": "software",
-      "filename": "play-station.png",
-      "path": "software/play-station.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/play-station.png"
+      "filename": "playstation.png",
+      "path": "software/playstation.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/playstation.png"
     },
     {
       "name": "Xbox",
@@ -2937,9 +2937,9 @@
     {
       "name": "1Password",
       "category": "software",
-      "filename": "1-password.png",
-      "path": "software/1-password.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/1-password.png"
+      "filename": "1password.png",
+      "path": "software/1password.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/1password.png"
     },
     {
       "name": "Flask",
@@ -3021,9 +3021,9 @@
     {
       "name": "Google PaLM",
       "category": "ai",
-      "filename": "google-pa-lm.png",
-      "path": "ai/google-pa-lm.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/google-pa-lm.png"
+      "filename": "google-palm.png",
+      "path": "ai/google-palm.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/google-palm.png"
     },
     {
       "name": "Android",
@@ -3063,16 +3063,16 @@
     {
       "name": "ElysiaJS",
       "category": "framework",
-      "filename": "elysia-js.png",
-      "path": "framework/elysia-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/elysia-js.png"
+      "filename": "elysiajs.png",
+      "path": "framework/elysiajs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/elysiajs.png"
     },
     {
       "name": "TensorFlow",
       "category": "library",
-      "filename": "tensor-flow.png",
-      "path": "library/tensor-flow.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/tensor-flow.png"
+      "filename": "tensorflow.png",
+      "path": "library/tensorflow.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/tensorflow.png"
     },
     {
       "name": "Midday",
@@ -3161,9 +3161,9 @@
     {
       "name": "TikTok",
       "category": "social",
-      "filename": "tik-tok.png",
-      "path": "social/tik-tok.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/tik-tok.png"
+      "filename": "tiktok.png",
+      "path": "social/tiktok.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/social/tiktok.png"
     },
     {
       "name": "Ngrok",
@@ -3189,9 +3189,9 @@
     {
       "name": "UpLeveled",
       "category": "education",
-      "filename": "up-leveled.png",
-      "path": "education/up-leveled.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/up-leveled.png"
+      "filename": "upleveled.png",
+      "path": "education/upleveled.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/education/upleveled.png"
     },
     {
       "name": "Zoom",
@@ -3329,9 +3329,9 @@
     {
       "name": "RelaGit",
       "category": "software",
-      "filename": "rela-git.png",
-      "path": "software/rela-git.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/rela-git.png"
+      "filename": "relagit.png",
+      "path": "software/relagit.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/relagit.png"
     },
     {
       "name": "T3 Stack",
@@ -3428,16 +3428,16 @@
     {
       "name": "ColdFusion",
       "category": "adobe",
-      "filename": "cold-fusion.png",
-      "path": "adobe/cold-fusion.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/cold-fusion.png"
+      "filename": "coldfusion.png",
+      "path": "adobe/coldfusion.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/coldfusion.png"
     },
     {
       "name": "ColdFusion Builder",
       "category": "adobe",
-      "filename": "cold-fusion-builder.png",
-      "path": "adobe/cold-fusion-builder.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/cold-fusion-builder.png"
+      "filename": "coldfusion-builder.png",
+      "path": "adobe/coldfusion-builder.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/coldfusion-builder.png"
     },
     {
       "name": "Connect",
@@ -3484,16 +3484,16 @@
     {
       "name": "FrameMaker",
       "category": "adobe",
-      "filename": "frame-maker.png",
-      "path": "adobe/frame-maker.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/frame-maker.png"
+      "filename": "framemaker.png",
+      "path": "adobe/framemaker.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/framemaker.png"
     },
     {
       "name": "FrameMaker Server",
       "category": "adobe",
-      "filename": "frame-maker-server.png",
-      "path": "adobe/frame-maker-server.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/frame-maker-server.png"
+      "filename": "framemaker-server.png",
+      "path": "adobe/framemaker-server.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/framemaker-server.png"
     },
     {
       "name": "Fresco",
@@ -3512,16 +3512,16 @@
     {
       "name": "InCopy",
       "category": "adobe",
-      "filename": "in-copy.png",
-      "path": "adobe/in-copy.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/in-copy.png"
+      "filename": "incopy.png",
+      "path": "adobe/incopy.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/incopy.png"
     },
     {
       "name": "InDesign Server",
       "category": "adobe",
-      "filename": "in-design-server.png",
-      "path": "adobe/in-design-server.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/in-design-server.png"
+      "filename": "indesign-server.png",
+      "path": "adobe/indesign-server.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/indesign-server.png"
     },
     {
       "name": "Lightroom Classic",
@@ -3604,16 +3604,16 @@
     {
       "name": "RoboHelp",
       "category": "adobe",
-      "filename": "robo-help.png",
-      "path": "adobe/robo-help.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/robo-help.png"
+      "filename": "robohelp.png",
+      "path": "adobe/robohelp.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/robohelp.png"
     },
     {
       "name": "RoboHelp Server",
       "category": "adobe",
-      "filename": "robo-help-server.png",
-      "path": "adobe/robo-help-server.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/robo-help-server.png"
+      "filename": "robohelp-server.png",
+      "path": "adobe/robohelp-server.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/robohelp-server.png"
     },
     {
       "name": "Adobe Stock",
@@ -3625,30 +3625,30 @@
     {
       "name": "Substance 3D Designer",
       "category": "adobe",
-      "filename": "substance-3-d-designer.png",
-      "path": "adobe/substance-3-d-designer.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3-d-designer.png"
+      "filename": "substance-3d-designer.png",
+      "path": "adobe/substance-3d-designer.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3d-designer.png"
     },
     {
       "name": "Substance 3D Painter",
       "category": "adobe",
-      "filename": "substance-3-d-painter.png",
-      "path": "adobe/substance-3-d-painter.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3-d-painter.png"
+      "filename": "substance-3d-painter.png",
+      "path": "adobe/substance-3d-painter.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3d-painter.png"
     },
     {
       "name": "Substance 3D Sampler",
       "category": "adobe",
-      "filename": "substance-3-d-sampler.png",
-      "path": "adobe/substance-3-d-sampler.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3-d-sampler.png"
+      "filename": "substance-3d-sampler.png",
+      "path": "adobe/substance-3d-sampler.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3d-sampler.png"
     },
     {
       "name": "Substance 3D Stager",
       "category": "adobe",
-      "filename": "substance-3-d-stager.png",
-      "path": "adobe/substance-3-d-stager.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3-d-stager.png"
+      "filename": "substance-3d-stager.png",
+      "path": "adobe/substance-3d-stager.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/adobe/substance-3d-stager.png"
     },
     {
       "name": "Technical Communication Suite",
@@ -3667,9 +3667,9 @@
     {
       "name": "PostCSS",
       "category": "compiler",
-      "filename": "post-css.png",
-      "path": "compiler/post-css.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/compiler/post-css.png"
+      "filename": "postcss.png",
+      "path": "compiler/postcss.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/compiler/postcss.png"
     },
     {
       "name": "SVG",
@@ -3779,16 +3779,16 @@
     {
       "name": "ManzDev",
       "category": "community",
-      "filename": "manz-dev.png",
-      "path": "community/manz-dev.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/manz-dev.png"
+      "filename": "manzdev.png",
+      "path": "community/manzdev.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/manzdev.png"
     },
     {
       "name": "MediaWiki",
       "category": "software",
-      "filename": "media-wiki.png",
-      "path": "software/media-wiki.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/media-wiki.png"
+      "filename": "mediawiki.png",
+      "path": "software/mediawiki.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/mediawiki.png"
     },
     {
       "name": "Carrd",
@@ -3807,16 +3807,16 @@
     {
       "name": "UnoCSS",
       "category": "devtool",
-      "filename": "uno-css.png",
-      "path": "devtool/uno-css.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/uno-css.png"
+      "filename": "unocss.png",
+      "path": "devtool/unocss.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/unocss.png"
     },
     {
       "name": "tRPC",
       "category": "framework",
-      "filename": "t-rpc.png",
-      "path": "framework/t-rpc.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/t-rpc.png"
+      "filename": "trpc.png",
+      "path": "framework/trpc.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/framework/trpc.png"
     },
     {
       "name": "Bluesky",
@@ -3884,9 +3884,9 @@
     {
       "name": "SoundCloud",
       "category": "music",
-      "filename": "sound-cloud.png",
-      "path": "music/sound-cloud.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/music/sound-cloud.png"
+      "filename": "soundcloud.png",
+      "path": "music/soundcloud.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/music/soundcloud.png"
     },
     {
       "name": "Mermaid",
@@ -3905,37 +3905,37 @@
     {
       "name": "UXAnaRangel",
       "category": "community",
-      "filename": "uxana-rangel.png",
-      "path": "community/uxana-rangel.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/uxana-rangel.png"
+      "filename": "uxanarangel.png",
+      "path": "community/uxanarangel.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/uxanarangel.png"
     },
     {
       "name": "UXCorpRangel",
       "category": "community",
-      "filename": "uxcorp-rangel.png",
-      "path": "community/uxcorp-rangel.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/uxcorp-rangel.png"
+      "filename": "uxcorprangel.png",
+      "path": "community/uxcorprangel.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/uxcorprangel.png"
     },
     {
       "name": "PostHog",
       "category": "devtool",
-      "filename": "post-hog.png",
-      "path": "devtool/post-hog.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/post-hog.png"
+      "filename": "posthog.png",
+      "path": "devtool/posthog.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/posthog.png"
     },
     {
       "name": "PowerToys",
       "category": "software",
-      "filename": "power-toys.png",
-      "path": "software/power-toys.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/power-toys.png"
+      "filename": "powertoys.png",
+      "path": "software/powertoys.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/powertoys.png"
     },
     {
       "name": "PowerShell",
       "category": "language",
-      "filename": "power-shell.png",
-      "path": "language/power-shell.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/power-shell.png"
+      "filename": "powershell.png",
+      "path": "language/powershell.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/language/powershell.png"
     },
     {
       "name": "Lottielab",
@@ -3947,9 +3947,9 @@
     {
       "name": "TypeGPU",
       "category": "software",
-      "filename": "type-gpu.png",
-      "path": "software/type-gpu.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/type-gpu.png"
+      "filename": "typegpu.png",
+      "path": "software/typegpu.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/typegpu.png"
     },
     {
       "name": "Microsoft .NET",
@@ -3989,9 +3989,9 @@
     {
       "name": "DeepSeek",
       "category": "ai",
-      "filename": "deep-seek.png",
-      "path": "ai/deep-seek.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/deep-seek.png"
+      "filename": "deepseek.png",
+      "path": "ai/deepseek.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/deepseek.png"
     },
     {
       "name": "Shiki",
@@ -4010,9 +4010,9 @@
     {
       "name": "Open WebUI",
       "category": "ai",
-      "filename": "open-web-ui.png",
-      "path": "ai/open-web-ui.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-web-ui.png"
+      "filename": "open-webui.png",
+      "path": "ai/open-webui.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-webui.png"
     },
     {
       "name": "Base UI",
@@ -4073,9 +4073,9 @@
     {
       "name": "xAI",
       "category": "ai",
-      "filename": "x-ai.png",
-      "path": "ai/x-ai.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/x-ai.png",
+      "filename": "xai.png",
+      "path": "ai/xai.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/xai.png",
       "variant": "Grok"
     },
     {
@@ -4137,9 +4137,9 @@
     {
       "name": "CurseForge",
       "category": "marketplace",
-      "filename": "curse-forge.png",
-      "path": "marketplace/curse-forge.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/marketplace/curse-forge.png"
+      "filename": "curseforge.png",
+      "path": "marketplace/curseforge.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/marketplace/curseforge.png"
     },
     {
       "name": "Ghostty",
@@ -4165,9 +4165,9 @@
     {
       "name": "GitHub",
       "category": "software",
-      "filename": "git-hub.png",
-      "path": "software/git-hub.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/git-hub.png"
+      "filename": "github.png",
+      "path": "software/github.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/github.png"
     },
     {
       "name": "Firebase Studio",
@@ -4186,9 +4186,9 @@
     {
       "name": "HeroUI",
       "category": "library",
-      "filename": "hero-ui.png",
-      "path": "library/hero-ui.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/hero-ui.png"
+      "filename": "heroui.png",
+      "path": "library/heroui.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/heroui.png"
     },
     {
       "name": "Convex",
@@ -4235,9 +4235,9 @@
     {
       "name": "cPanel",
       "category": "software",
-      "filename": "c-panel.png",
-      "path": "software/c-panel.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/c-panel.png"
+      "filename": "cpanel.png",
+      "path": "software/cpanel.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/cpanel.png"
     },
     {
       "name": "Lovable",
@@ -4256,16 +4256,16 @@
     {
       "name": "OpenRouter",
       "category": "ai",
-      "filename": "open-router.png",
-      "path": "ai/open-router.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-router.png"
+      "filename": "openrouter.png",
+      "path": "ai/openrouter.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/openrouter.png"
     },
     {
       "name": "OpenHunts",
       "category": "community",
-      "filename": "open-hunts.png",
-      "path": "community/open-hunts.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/open-hunts.png"
+      "filename": "openhunts.png",
+      "path": "community/openhunts.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/community/openhunts.png"
     },
     {
       "name": "Kokonut UI",
@@ -4326,9 +4326,9 @@
     {
       "name": "PlainSignal",
       "category": "analytics",
-      "filename": "plain-signal.png",
-      "path": "analytics/plain-signal.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/analytics/plain-signal.png"
+      "filename": "plainsignal.png",
+      "path": "analytics/plainsignal.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/analytics/plainsignal.png"
     },
     {
       "name": "Heptabase",
@@ -4340,16 +4340,16 @@
     {
       "name": "UnJS",
       "category": "library",
-      "filename": "un-js.png",
-      "path": "library/un-js.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/un-js.png"
+      "filename": "unjs.png",
+      "path": "library/unjs.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/unjs.png"
     },
     {
       "name": "PowerSync",
       "category": "sync-engine",
-      "filename": "power-sync.png",
-      "path": "sync-engine/power-sync.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/sync-engine/power-sync.png"
+      "filename": "powersync.png",
+      "path": "sync-engine/powersync.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/sync-engine/powersync.png"
     },
     {
       "name": "n8n",
@@ -4382,9 +4382,9 @@
     {
       "name": "WebGL",
       "category": "library",
-      "filename": "web-gl.png",
-      "path": "library/web-gl.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/web-gl.png"
+      "filename": "webgl.png",
+      "path": "library/webgl.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/library/webgl.png"
     },
     {
       "name": "Intello",
@@ -4410,9 +4410,9 @@
     {
       "name": "LottieFiles",
       "category": "design",
-      "filename": "lottie-files.png",
-      "path": "design/lottie-files.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/design/lottie-files.png"
+      "filename": "lottiefiles.png",
+      "path": "design/lottiefiles.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/design/lottiefiles.png"
     },
     {
       "name": "Mintlify",
@@ -4431,9 +4431,9 @@
     {
       "name": "TravelPerk",
       "category": "software",
-      "filename": "travel-perk.png",
-      "path": "software/travel-perk.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/travel-perk.png"
+      "filename": "travelperk.png",
+      "path": "software/travelperk.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/travelperk.png"
     },
     {
       "name": "Sanity",
@@ -4536,9 +4536,9 @@
     {
       "name": "VoidZero",
       "category": "voidzero",
-      "filename": "void-zero.png",
-      "path": "voidzero/void-zero.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/voidzero/void-zero.png"
+      "filename": "voidzero.png",
+      "path": "voidzero/voidzero.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/voidzero/voidzero.png"
     },
     {
       "name": "Tembo",
@@ -4557,9 +4557,9 @@
     {
       "name": "AbacatePay",
       "category": "payment",
-      "filename": "abacate-pay.png",
-      "path": "payment/abacate-pay.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/payment/abacate-pay.png"
+      "filename": "abacatepay.png",
+      "path": "payment/abacatepay.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/payment/abacatepay.png"
     },
     {
       "name": "Google Calendar",
@@ -4648,16 +4648,16 @@
     {
       "name": "OpenCode",
       "category": "ai",
-      "filename": "open-code.png",
-      "path": "ai/open-code.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-code.png"
+      "filename": "opencode.png",
+      "path": "ai/opencode.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/opencode.png"
     },
     {
       "name": "OpenClaw",
       "category": "ai",
-      "filename": "open-claw.png",
-      "path": "ai/open-claw.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/open-claw.png"
+      "filename": "openclaw.png",
+      "path": "ai/openclaw.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/openclaw.png"
     },
     {
       "name": "Dracula",
@@ -4775,9 +4775,9 @@
     {
       "name": "ClickUp",
       "category": "software",
-      "filename": "click-up.png",
-      "path": "software/click-up.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/click-up.png"
+      "filename": "clickup.png",
+      "path": "software/clickup.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/clickup.png"
     },
     {
       "name": "Postqued",
@@ -4803,9 +4803,9 @@
     {
       "name": "TanStack",
       "category": "software",
-      "filename": "tan-stack.png",
-      "path": "software/tan-stack.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/tan-stack.png"
+      "filename": "tanstack.png",
+      "path": "software/tanstack.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/tanstack.png"
     },
     {
       "name": "Mastra",
@@ -4824,9 +4824,9 @@
     {
       "name": "TypeSafe AI",
       "category": "ai",
-      "filename": "type-safe-ai.png",
-      "path": "ai/type-safe-ai.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/type-safe-ai.png"
+      "filename": "typesafe-ai.png",
+      "path": "ai/typesafe-ai.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/ai/typesafe-ai.png"
     },
     {
       "name": "Cockroach Labs",
@@ -4838,9 +4838,9 @@
     {
       "name": "LogBrew",
       "category": "devtool",
-      "filename": "log-brew.png",
-      "path": "devtool/log-brew.png",
-      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/log-brew.png"
+      "filename": "logbrew.png",
+      "path": "devtool/logbrew.png",
+      "url": "https://raw.githubusercontent.com/itsfizys/logo-assets/main/devtool/logbrew.png"
     }
   ]
 }
