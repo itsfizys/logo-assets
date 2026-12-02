@@ -1,6 +1,6 @@
 # logo-assets
 
-A static, categorized collection of **685 logo PNGs**. Each file is stored in a category folder and named with a normalized logo name plus its SVGL catalog ID, which keeps duplicate names distinct.
+A static, categorized collection of **685 logo PNGs**. Each file is in a category folder and uses a readable logo name. When a category contains multiple versions of the same logo, the filename includes a short variant label.
 
 ## Browse categories
 
@@ -47,15 +47,11 @@ A static, categorized collection of **685 logo PNGs**. Each file is stored in a 
 Fetch a file directly from GitHub Raw. For example:
 
 ```text
-https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/stripe-662.png
+https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/stripe.png
 ```
 
-Use [`index.json`](./index.json) for the category counts and complete catalog. Each item includes its name, category, repository path, direct raw URL, and source asset URL. In code, construct a URL from the `base_url` value and an item's `path`.
+Use [`index.json`](./index.json) for category counts and the complete catalog. Each entry provides its name, category, filename, repository path, and direct raw URL. In code, combine the `base_url` value with an item's `path`.
 
 ## Format and variants
 
-The files are 512 × 512 transparent PNGs. For catalog entries with light/dark alternatives, the light variant was selected where available. Each logo is placed under the first category listed for it in the source catalog; this repository contains one PNG per catalog entry.
-
-## Source and rights
-
-The logo artwork was retrieved from the [SVGL logo catalog](https://api.svgl.app/). Brand names and artwork remain the property of their respective owners. This repository is a static export; inclusion does not imply endorsement or grant additional rights to use any brand asset. Check the relevant brand guidelines before reuse.
+The files are 512 × 512 transparent PNGs. For entries with light/dark alternatives, the light variant was selected where available. Each logo is placed in its primary category folder, with one PNG per catalog entry.
